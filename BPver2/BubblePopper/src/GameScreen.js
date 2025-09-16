@@ -350,7 +350,7 @@ exports = Class(ImageView, function (supr) {
 	};
 
 	this.getRandomBubbleColor = function (){
-		return bcolors[Math.floor(Math.random()*(bcolors.length-1))];
+		return bcolors[Math.floor(Math.random()*bcolors.length)];
 	};
 		
 	this.loadBall = function (){
